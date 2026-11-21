@@ -568,6 +568,7 @@ def footer(path):
       </a>
       <p class="footer__tagline">AI systems, scoped and shipped. An independent studio in Dhaka, building for teams anywhere.</p>
       <a href="mailto:{email}" class="footer__email">{email}</a>
+      <a href="https://calendly.com/foradilswork/30min" target="_blank" rel="noopener noreferrer" class="footer__book">Book a 30-minute call →</a>
       <img src="{mascot}" alt="" class="footer__mascot" width="236" height="228" loading="lazy" decoding="async">
       <div class="footer__social">{socials}</div>
     </div>

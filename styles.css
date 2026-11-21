@@ -984,6 +984,7 @@ button { cursor: pointer; font-family: inherit; border: none; background: none; 
 .hero__cta-row .btn,
 .page-hero__ctas .btn,
 .cta-band__btns .btn,
+.call-card__btns .btn,
 .demo-strip__inner .btn {
   width: auto;
 }

@@ -1021,7 +1021,7 @@ a.chip--link:hover { border-color: var(--accent); color: var(--accent); }
   background: radial-gradient(ellipse 60% 80% at 50% 100%, var(--glow) 0%, transparent 65%);
   pointer-events: none; z-index: -1;
 }
-.cta-band__inner { max-width: 720px; margin: 0 auto; }
+.cta-band__inner { max-width: 780px; margin: 0 auto; }
 .cta-band__t {
   font-family: var(--font-display);
   font-weight: 600;
@@ -1388,6 +1388,10 @@ a.chip--link:hover { border-color: var(--accent); color: var(--accent); }
 }
 .call-card__t { font-family: var(--font-display); font-weight: 600; font-size: 1.4rem; letter-spacing: -0.02em; color: var(--text); }
 .call-card__d { font-family: var(--font-body); font-size: var(--size-sm); color: var(--dim); line-height: 1.7; margin: var(--sp-4) 0 var(--sp-6); }
+.call-card__btns { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 640px) {
+  .call-card__btns .btn { flex: 1 1 100%; justify-content: center; padding: 10px 16px; font-size: 0.9rem; }
+}
 .call-card__meta { font-family: var(--font-body); font-size: 0.78rem; color: var(--dim-2); line-height: 1.6; margin-top: var(--sp-6); }
 .call-card__meta a { color: var(--dim); text-decoration: underline; text-underline-offset: 3px; }
 .call-card__meta a:hover { color: var(--accent); }
@@ -2135,6 +2139,8 @@ body.vd-hide-en .vd-turn__en { display: none; }
 
 /* Footer email: readable in both themes */
 .footer__email { color: var(--text-2); opacity: 0.88; font-size: 0.92rem; }
+.footer__book { display: block; margin-top: 4px; color: var(--accent); opacity: 0.92; font-size: 0.92rem; }
+.footer__book:hover { opacity: 1; }
 
 /* Hero key line: the trust triple deserves full presence */
 .hero-keys { color: var(--text); font-weight: 500; }

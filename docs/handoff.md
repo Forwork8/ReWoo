@@ -505,3 +505,41 @@ Owner instruction. Changed at the source of truth and in every consumer:
 - `docs/handoff.md` Revision ≤10 texts and `docs/coverage-map.md` retain historical
   `hello@rewoo.tech` references by design (history is not rewritten); only served pages
   carry the new address.
+
+## Revision 12 — 2026-11-21 (owner request: Calendly booking link added)
+
+Owner-supplied link: `https://calendly.com/foradilswork/30min` (verified live, HTTP 200). Added as a
+first-class way to book the existing thirty-minute intro call, wired in four places:
+
+1. **Contact page — "Book a call" card**: second button "Pick a time on Calendly →" (outline pill,
+   calendar icon, external, `noopener`) beside the WhatsApp primary; buttons wrapped in a new
+   `.call-card__btns` flex row. The card's meta line dropped its now-contradictory
+   "No scheduler middleman:" prefix and now reads "Message directly and agree a time in minutes —
+   or pick a slot yourself above…".
+2. **Contact page — "Direct lines"**: fourth card "Book a call — pick a thirty-minute slot — live
+   calendar, your timezone" (grid moved 3 → 4 columns) between WhatsApp and LinkedIn.
+3. **Homepage closing CTA**: third button "Book a 30-minute call" (outline, calendar icon); sub-copy
+   now "Draft your plan in sixty seconds, message WhatsApp, or book a thirty-minute call — an honest
+   mapping to systems, or a clear no."
+4. **Footer (all ~50 generated pages)**: "Book a 30-minute call →" link under the email in the
+   brand block (`.footer__book`, accent color, external, `noopener`).
+
+Supporting CSS: `.call-card__btns` row + mobile stacking (full-width, centered, single-line at
+≤640px); `.call-card__btns .btn` added to the base "inline CTA pairs" auto-width list (fixes the
+base `.btn--outline { width: 100% }` stretch); `.cta-band__inner` 720 → 780px so the three CTA
+buttons fit one row; `&nbsp;` before the Calendly arrow to prevent an orphaned "→".
+
+Not changed: WhatsApp deep-links and prefilled text, email draft composer, the inquiry flow, and
+the existing CTA labels/destinations all remain as-is. Calendly opens as a normal external link —
+no embeds, no third-party scripts added.
+
+### Verification (this revision)
+
+| Check | Result |
+|---|---|
+| Regeneration | 50 pages clean |
+| Link placement | Contact page: 3 links (call-card button, Direct lines card, footer); homepage: 2 (CTA button, footer); footer link on every generated page |
+| Link target | calendly.com/foradilswork/30min responds 200 |
+| Browser | Contact: 4 Direct-lines cards in a row, both call-card buttons render, old "No scheduler middleman" copy gone, 0 console errors; Homepage: three CTA buttons on one row at 1440px; error sweep clean on index/contact/package detail |
+| Responsive | 0 horizontal overflow at 1440 and 390; call-card buttons single-line full-width centered at 390px |
+| VLM review | Call-card buttons (desktop + mobile) and the 3-button CTA row all pass: clean layout, arrows inline, no orphaned arrows, no overlap |
