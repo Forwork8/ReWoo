@@ -450,3 +450,58 @@ Re-verified on a fresh clone of the pushed branch (2026-11-10): regeneration byt
 (0 diff after rebuild); homepage, capabilities hub, and a nested system page render with 0 console
 errors, 0 broken images, and 0 horizontal overflow; VLM screenshot review of the homepage confirms
 the white canvas, pill navigation, blue-emphasis headline, and mascot artwork.
+
+## Revision 11 — 2026-11-21 (owner request: homepage stat strip removed; contact email switched)
+
+Context: the redesign from Revision 10 was merged into `main` via PR #3 (`22d88b8`). This revision
+records two owner-requested content changes made directly on `main`.
+
+### 1. Homepage proof stat strip removed
+
+The strip under the hero (four stats: "2 live demos… no signup", "1 first-author research
+publication — Bengali speaker diarization", "Master Kaggle rank…", "100% of engagements begin
+with a written plan") was removed per owner request. Removed with it:
+
+- `scripts/templates/index.html` — the `stat-band` section (homepage is the only user).
+- `scripts/data_site.py` — the now-unused `HOME["stats"]` data list.
+- `site.css` — all `.stat-band` / `.stat__v` / `.stat__l` rules (v3 section 4, the 640px media
+  rule, and the v5 overrides). `vd-stat` voice-demo classes are unrelated and untouched.
+
+Scope note: credential mentions elsewhere (about/proof pages, meta descriptions) were NOT part of
+the request and remain as-is — see "owner-input items" below.
+
+### 2. Contact email switched: `hello@rewoo.tech` → `adilshamim696@gmail.com`
+
+Owner instruction. Changed at the source of truth and in every consumer:
+
+- `scripts/data_site.py` `SITE["email"]` — drives the footer email and the JSON-LD
+  `ContactPoint.email` on all ~50 generated pages.
+- `scripts/templates/contact.html` — intro-call card mailto, "Direct lines" Email card
+  (href + label), WhatsApp-card mailto fallback.
+- `site.js` `EMAIL_TO` — inquiry form draft composition (mailto + clipboard copy text).
+- `demos.js` — Scope Generator "Send it to ReWoo" mail button and the drafted-plan footer line.
+- Hand-maintained pages edited directly: `privacy.html` (rights-contact + footer),
+  `terms.html` (contact + footer), `solutions.html` (copy-confirmation + footer),
+  `order-desk/index.html` (sales/contact links). `order-desk/auth.html`'s `demo@rewoo.tech`
+  fake login hint is not the contact address and was left alone.
+- `README.md` structure comment updated.
+
+### Verification (this revision)
+
+| Check | Result |
+|---|---|
+| Regeneration | `python3 scripts/build_site.py` — 50 pages, clean |
+| Old email in served files | 0 occurrences of `hello@rewoo.tech` across all HTML/JS/JSON/XML |
+| New email in served files | 55 files carry `adilshamim696@gmail.com` (incl. JSON-LD + footers) |
+| Stat strip | 0 `.stat-band`/`.stat` elements in any generated page; "Kaggle" absent from homepage |
+| Browser (agent-browser) | Homepage: stat band gone, footer + JSON-LD email = new, 0 console errors, 0 horizontal overflow. Contact: all mailto = new email, WhatsApp number intact (+880 1321-073452), 0 errors. Scope Generator: demos.js mailto = new email, 0 errors |
+| VLM screenshot review | Hero → demos seam clean: no leftover band, borders, or artifacts after the removal; spacing reads as intentional |
+
+### Known limits / owner-input items
+
+- Credential text (research publication, Kaggle Master) still appears on `about.html`
+  (founder section, kept per the earlier owner decision), `proof.html` (credential cards),
+  and in meta descriptions (`build_site.py`). Say the word to strip those too.
+- `docs/handoff.md` Revision ≤10 texts and `docs/coverage-map.md` retain historical
+  `hello@rewoo.tech` references by design (history is not rewritten); only served pages
+  carry the new address.

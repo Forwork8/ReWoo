@@ -18,7 +18,7 @@ SITE = {
         "a written plan before anything begins, and complete handover. Agents, pipelines, and retrieval "
         "systems that fit the tools you already run — and then the keys are yours."
     ),
-    "email": "hello@rewoo.tech",
+    "email": "adilshamim696@gmail.com",
     "whatsapp": "+8801321073452",
     "location": "Dhaka, Bangladesh",
     "socials": [
@@ -39,12 +39,6 @@ HOME = {
         ),
         "cta_primary": {"label": "Message on WhatsApp", "href": "contact.html"},
         "cta_secondary": {"label": "Get an instant scope", "href": "scope-generator.html"},
-        "stats": [
-            {"v": "2", "l": "live demos on this site — open them, no signup"},
-            {"v": "1", "l": "first-author research publication — Bengali speaker diarization"},
-            {"v": "Master", "l": "Kaggle rank — competition-verified"},
-            {"v": "100%", "l": "of engagements begin with a written plan"},
-        ],
     },
     "proof": {
         "overline": "Proof, not promises",
@@ -370,7 +364,7 @@ CONTACT = {
         "overline": "Other ways",
         "headline": "Direct lines.",
         "items": [
-            {"t": "Email", "d": "Write directly — same person, same speed.", "href": "mailto:hello@rewoo.tech", "label": "hello@rewoo.tech"},
+            {"t": "Email", "d": "Write directly — same person, same speed.", "href": "mailto:adilshamim696@gmail.com", "label": "adilshamim696@gmail.com"},
             {"t": "WhatsApp", "d": "The fastest line to the studio.", "href": "contact.html", "label": "+880 1321-073452"},
             {"t": "LinkedIn", "d": "Studio updates and occasional build notes.", "href": "https://linkedin.com/company/rewoo", "label": "ReWoo on LinkedIn"},
         ],

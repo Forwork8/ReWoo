@@ -485,7 +485,7 @@
     var form = $('#inquiry-form');
     if (!form) return;
 
-    var EMAIL_TO = 'hello@rewoo.tech';
+    var EMAIL_TO = 'adilshamim696@gmail.com';
     var review = $('#review');
     var reviewPre = $('#review-pre');
     var reviewMailto = $('#review-mailto');

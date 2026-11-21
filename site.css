@@ -283,47 +283,7 @@
 
 
 /* =============================================================================
-   4. STAT BAND (honest, site-verifiable counts)
-   ============================================================================= */
-
-.stat-band {
-  background: var(--surface);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: var(--sp-12) var(--sp-6);
-}
-.stat-band__inner {
-  max-width: var(--maxw);
-  margin: 0 auto;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: var(--sp-8);
-}
-.stat { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 150px; }
-.stat__v {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 2.8rem;
-  line-height: 1;
-  color: var(--text);
-}
-.stat__l {
-  font-family: var(--font-body);
-  font-size: 0.75rem;
-  color: var(--dim);
-  letter-spacing: 0.02em;
-  text-align: center;
-  max-width: 220px;
-}
-@media (max-width: 768px) {
-  .stat-band__inner { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-8); }
-  .stat { min-width: 0; }
-}
-
-
-/* =============================================================================
-   5. CARDS — link cards, mini cards, grids
+   4. CARDS — link cards, mini cards, grids
    ============================================================================= */
 
 .card-grid {
@@ -2133,7 +2093,6 @@ body.vd-hide-en .vd-turn__en { display: none; }
   .vd-kv { grid-template-columns: 1fr; gap: 2px; padding: 10px 14px; }
   .sg-bar { grid-template-columns: 1fr 40px; }
   .sg-bar__l { grid-column: 1 / -1; }
-  .stat-band__inner { flex-wrap: wrap; }
   .ks-console__bar { flex-wrap: wrap; border-radius: var(--r); }
   .ks-console__bar .btn { width: 100%; }
 }
@@ -2228,38 +2187,9 @@ body.vd-hide-en .vd-turn__en { display: none; }
 
 /* =============================================================================
    v5 — REFERENCE-INSPIRED REDESIGN COMPONENTS (2026)
-   Homepage composition pieces: stat band, pastel demo panels, engagement
+   Homepage composition pieces: pastel demo panels, engagement
    process with central preview, 3+2 engagement cards, studio orbital.
    ============================================================================= */
-
-/* ---- Stat band — quiet strip of verifiable counts -------------------- */
-
-.stat-band { background: var(--bg); border: none; padding: 24px var(--sp-6) 0; }
-.stat-band__inner {
-  max-width: 980px;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: var(--sp-8);
-}
-.stat { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
-.stat__v {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 2rem;
-  line-height: 1.05;
-  color: var(--accent);
-  letter-spacing: -0.02em;
-}
-.stat__l {
-  font-family: var(--font-body);
-  font-size: 0.8rem;
-  color: var(--dim);
-  line-height: 1.5;
-  max-width: 230px;
-}
-@media (max-width: 860px) {
-  .stat-band__inner { grid-template-columns: 1fr 1fr; gap: var(--sp-8) var(--sp-5); }
-}
 
 /* ---- Pastel demo panels — square illustration tops, text underneath ---- */
 

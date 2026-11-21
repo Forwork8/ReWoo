@@ -63,7 +63,7 @@ ReWoo/
 │   └── handoff.md              # Change summary, verification results, owner-input gaps
 ├── solutions.html / solutions.css / solutions.js   # Earlier agency page (preserved route)
 ├── order-desk/                 # Demo app (preserved, not featured)
-├── privacy.html / terms.html   # Legal pages (contact updated to hello@rewoo.tech)
+├── privacy.html / terms.html   # Legal pages (contact updated to adilshamim696@gmail.com)
 ├── sitemap.xml / robots.txt    # Generated
 └── manifest.json               # Web app manifest
 ```

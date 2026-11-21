@@ -715,7 +715,7 @@
       actions.appendChild(copyBtn);
 
       var mailBtn = el('a', 'btn btn--primary', 'Send it to ReWoo →');
-      mailBtn.href = 'mailto:hello@rewoo.tech?subject=' +
+      mailBtn.href = 'mailto:adilshamim696@gmail.com?subject=' +
         encodeURIComponent('Scope generator draft — ReWoo') + '&body=' +
         encodeURIComponent(scopeText + '\n\n—\nDrafted with the ReWoo Scope Generator (rewoo.tech/scope-generator.html)');
       actions.appendChild(mailBtn);
@@ -798,7 +798,7 @@
       L.push('- Three examples of done-right — good and bad.');
       L.push('');
       L.push('9. NEXT STEP');
-      L.push('Send this draft to hello@rewoo.tech or message WhatsApp — the reply is a human (the founder), and the first call is thirty minutes.');
+      L.push('Send this draft to adilshamim696@gmail.com or message WhatsApp — the reply is a human (the founder), and the first call is thirty minutes.');
       return L.join('\n');
 
       function clarity_hint(t) { return t.split(/[.!?]/).length <= 2 && t.length < 160; }
