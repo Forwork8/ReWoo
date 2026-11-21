@@ -2,9 +2,9 @@
 """ReWoo site content — global meta, homepage, about, resources, contact.
 
 Verified facts used: brand from rewoo.tech CSS (Fraunces/Inter, #6E97FF/#0066CC,
-dark default with light theme), Dhaka Bangladesh origin and founder bio details
-as published on the current live site, contacts actually used on the live site
-(adilshamim696@gmail.com, WhatsApp +880 1321-073452), LinkedIn/X socials.
+dark default with light theme), company positioning as an AI technology company,
+contacts actually used on the live site (adilshamim696@gmail.com, WhatsApp
++880 1321-073452), LinkedIn/X socials.
 No invented metrics, clients, or awards.
 """
 
@@ -20,7 +20,7 @@ SITE = {
     ),
     "email": "adilshamim696@gmail.com",
     "whatsapp": "+8801321073452",
-    "location": "Dhaka, Bangladesh",
+    "location": "Working with teams worldwide",
     "socials": [
         {"label": "LinkedIn", "url": "https://linkedin.com/company/rewoo"},
         {"label": "X", "url": "https://x.com/ReWootech8"},
@@ -59,26 +59,25 @@ HOME = {
         "overline": "Who we are",
         "headline": "A small studio with a narrow focus: <em>systems that hold up.</em>",
         "body": [
-            "ReWoo is an independent AI systems studio based in Dhaka, Bangladesh, working with teams anywhere. We design and build scoped systems — not decks, not demos, not a platform you rent forever.",
+            "ReWoo is an AI technology company working with teams anywhere. We design and build scoped systems — not decks, not demos, not a platform you rent forever.",
             "The studio runs on three commitments you can check: every engagement begins with a written plan; every build hands over code, configuration, and documentation you own; and every claim on this site is either verifiable or clearly marked as an offer, not a history.",
         ],
-        "link": {"label": "More about the studio", "href": "about.html"},
+        "link": {"label": "More about the company", "href": "about.html"},
     },
-    "founder": {
-        "overline": "The founder",
-        "headline": "Adil. <em>The person who scopes it builds it.</em>",
+    "company": {
+        "overline": "The company",
+        "headline": "Building intelligent systems <em>for a better future.</em>",
         "body": (
-            "An AI systems engineer from Dhaka with a first-author publication on Bengali speaker diarization, "
-            "a Kaggle Master rank, and a first client system delivered in the United Kingdom. One mind from "
-            "first call to handover — no account managers, no hand-offs, no telephone game."
+            "ReWoo is an AI technology company designing and developing intelligent systems that help businesses "
+            "automate complex workflows, improve decision-making, and unlock new opportunities."
         ),
         "facts": [
-            {"t": "First-author research", "d": "Bengali speaker diarization — published, citable, peer-reviewed work in low-resource-language AI."},
-            {"t": "Kaggle Master", "d": "A competition tier earned on leaderboards, not self-awarded — machine learning skill with receipts."},
-            {"t": "UK first client", "d": "The studio's first engagement was delivered for a client in the United Kingdom."},
-            {"t": "Direct line", "d": "Every conversation lands with the engineer who would architect and build the system."},
+            {"t": "Mission", "d": "Make artificial intelligence practical, accessible, and trustworthy for businesses worldwide."},
+            {"t": "Vision", "d": "A future where intelligent systems handle repetitive work, allowing people to focus on creativity, innovation, and meaningful decisions."},
+            {"t": "What we build", "d": "Agentic AI systems, workflow automation, knowledge and document intelligence, voice and communication intelligence, custom machine learning, and AI-powered business applications."},
+            {"t": "How we work", "d": "Thoughtful architecture, iterative development, rigorous evaluation, and complete handover — reliable, explainable, secure, measurable."},
         ],
-        "link": {"label": "Meet the founder", "href": "about.html#founder"},
+        "link": {"label": "What we build", "href": "about.html#what-we-build"},
     },
     "capabilities": {
         "overline": "Capabilities",
@@ -165,65 +164,61 @@ HOME = {
 
 ABOUT = {
     "hero": {
-        "eyebrow": "About",
-        "headline": "An AI systems studio, <em>built like the work it ships.</em>",
-        "sub": "Small, senior, and deliberately narrow: we scope, design, and build AI systems — then hand them over completely.",
+        "eyebrow": "About ReWoo",
+        "headline": "Building intelligent systems <em>for a better future.</em>",
+        "sub": "ReWoo is an AI technology company designing and developing intelligent systems that help businesses automate complex workflows, improve decision-making, and unlock new opportunities.",
+        "badges": ["AI technology company", "Research-driven engineering", "Working with teams worldwide"],
     },
-    "founder": {
-        "overline": "The founder",
-        "name": "Adil",
-        "role": "Founder · AI systems engineer",
-        "headline": "The person who scopes it <em>is the person who builds it.</em>",
+    "who": {
+        "overline": "Who we are",
+        "headline": "AI, engineering, and research — <em>applied to real problems.</em>",
         "paras": [
-            "ReWoo is run by Adil, an AI systems engineer from Dhaka, Bangladesh. Before the studio there was research: a first-author publication on Bengali speaker diarization — the problem of deciding who spoke when in audio — and a Kaggle Master rank earned in open competition. Both taught the same lesson the studio now sells: claims should be measured, evaluated, and falsifiable.",
-            "The studio's first client engagement was delivered for a team in the United Kingdom, and the shape of that work set the template every engagement still follows: a written plan before anything began, a system built around the client's own stack, and a complete handover.",
-            "Staying deliberately small is the design, not a stage. One mind carries your system from first call to handover — no account managers, no hand-offs, no telephone game between the person who promised and the person who builds. The constraint keeps every claim on this site checkable, because the person making it signs the work.",
-        ],
-        "facts": [
-            {"t": "First-author research publication", "d": "Bengali speaker diarization — low-resource-language AI, where the studio's voice work is grounded."},
-            {"t": "Kaggle Master rank", "d": "One of Kaggle's earned competition tiers — machine learning skill with public leaderboards behind it."},
-            {"t": "First client: United Kingdom", "d": "The studio's first engagement was a delivered system for a UK team — case study in preparation, pending client sign-off."},
-            {"t": "Direct line, always", "d": "WhatsApp and email reach the founder directly — the same person who would architect and build your system."},
-        ],
-        "links": [
-            {"label": "See the live demos", "href": "proof.html"},
-            {"label": "Read the retrieval benchmark", "href": "demo-search.html#benchmark"},
-            {"label": "Message Adil on WhatsApp", "href": "contact.html"},
+            "We bring together artificial intelligence, software engineering, and research to solve real-world business problems.",
+            "From autonomous agents and knowledge intelligence to workflow automation and custom AI applications, ReWoo transforms emerging technologies into practical, reliable solutions.",
         ],
     },
-    "story": {
-        "overline": "The studio",
-        "headline": "Started in Dhaka. Built for anywhere.",
-        "paras": [
-            "ReWoo started in Dhaka, Bangladesh — founded by a builder with a first-author research paper, a Kaggle Master rank, and a first client in the United Kingdom. The studio's origin is its method: work that survives scrutiny, delivered from a place global players do not reach.",
-            "Today ReWoo designs and builds AI systems for teams at every stage — from a founder automating their first workflow to enterprises with governance requirements. What has not changed is the shape of the work: a written plan, a system built around the client's own stack, and a complete handover.",
-            "The studio stays deliberately small. The person who scopes your system is the person who builds it, evaluates it, and hands it over. That constraint is a feature: it keeps every claim on this site checkable, because the person making it signs the work.",
-        ],
+    "mission": {
+        "overline": "Why we exist",
+        "headline": "Mission and <em>vision.</em>",
+        "mission": "Make artificial intelligence practical, accessible, and trustworthy for businesses worldwide.",
+        "vision": "Create a future where intelligent systems handle repetitive work, allowing people to focus on creativity, innovation, and meaningful decisions.",
     },
-    "principles": {
-        "overline": "How we work",
-        "headline": "Five commitments, <em>in writing.</em>",
+    "build": {
+        "overline": "What we build",
+        "headline": "From agents to applications, <em>systems that work.</em>",
         "items": [
-            {"t": "Plan before build", "d": "No engagement begins without a written plan: what gets built, the steps, the timeline, and every term. Approved by you, or it does not happen."},
-            {"t": "Own your system", "d": "Code, configuration, credentials, and documentation transfer at handover. Lock-in is a business model we decline."},
-            {"t": "Evaluate, then say it straight", "d": "Systems are scored against your real cases, failures included. If the bar cannot be met, you get a stop recommendation, not a soft landing."},
-            {"t": "Design for the boring days", "d": "Retries, idempotency, logs, alerts, runbooks, and human exception queues — the unglamorous engineering that keeps systems alive after the demo."},
-            {"t": "Say no when no is the answer", "d": "Some workflows should not be automated, some data is not ready, some budgets are better unspent. An honest no is part of the service."},
+            {"t": "Agentic AI systems", "d": "Autonomous agents that plan multi-step work, use your tools, and operate inside guardrails you set.", "href": "capabilities/agentic-ai-systems.html"},
+            {"t": "Intelligent workflow automation", "d": "Automations that take repetitive operational work off your team — scoped, monitored, and handed over completely.", "href": "capabilities/workflow-automation.html"},
+            {"t": "Knowledge and document intelligence", "d": "Retrieval and document understanding grounded in your own content, with citations you can check.", "href": "systems/knowledge-retrieval.html"},
+            {"t": "Voice and communication intelligence", "d": "Speech and conversation systems — transcription, understanding, and response across languages.", "href": "systems/voice-intelligence.html"},
+            {"t": "Custom machine learning solutions", "d": "Models and pipelines built around your data and your problem, evaluated against your real cases.", "href": "capabilities.html"},
+            {"t": "AI-powered business applications", "d": "Intelligence placed inside the tools your team already runs — from a first automation to production systems.", "href": "packages.html"},
         ],
     },
-    "carries": {
-        "overline": "What the studio carries into every build",
-        "headline": "Research-grade habits, production-grade results.",
+    "philosophy": {
+        "overline": "Our engineering philosophy",
+        "headline": "Reliable, explainable, secure, <em>and measurable.</em>",
         "paras": [
-            "The studio's founder background — a first-author research publication and a Kaggle Master ranking — shows up as discipline, not decoration: evaluation sets instead of anecdotes, measured claims instead of marketing numbers, and experiments designed to be falsifiable.",
-            "That is also why this website states plainly which parts of ReWoo's offering are built, which are proposed engagements, and which are explorations for the future. A studio that sells rigor has to run its own site by the same rules.",
+            "We believe intelligent systems should be reliable, explainable, secure, and measurable.",
+            "Every engagement begins with a clear understanding of the problem, followed by thoughtful architecture, iterative development, rigorous evaluation, and complete handover.",
+        ],
+    },
+    "commitments": {
+        "overline": "Our commitments",
+        "headline": "What we promise, <em>in writing.</em>",
+        "items": [
+            {"t": "Build with purpose", "d": "Every system starts from a real business problem — never technology looking for a use case."},
+            {"t": "Measure real business outcomes", "d": "Success is defined before the build begins and scored against your real cases — not demo-day impressions."},
+            {"t": "Prioritize security and transparency", "d": "Where your data lives and how it is treated is documented in writing — least access, no silent retention."},
+            {"t": "Design for reliability and scalability", "d": "Retries, monitoring, alerts, and runbooks from day one — engineering that keeps systems alive after the demo."},
+            {"t": "Respect customer data and ownership", "d": "Code, configuration, credentials, and documentation transfer at handover. Your system stays yours."},
         ],
     },
     "cta": {
-        "headline": "See how an engagement runs.",
-        "sub": "Five steps from intro call to complete handover — the same for every client, written the same for everyone.",
-        "label": "How engagements work",
-        "href": "index.html#how-it-works",
+        "headline": "Let's build what comes next.",
+        "sub": "Transform your business challenges into intelligent solutions with ReWoo.",
+        "label": "Plan your project",
+        "href": "scope-generator.html",
     },
 }
 

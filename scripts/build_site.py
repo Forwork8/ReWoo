@@ -319,7 +319,6 @@ ORG_JSONLD = {
     "@context": "https://schema.org", "@type": "Organization",
     "name": "ReWoo", "url": SITE["url"], "email": SITE["email"],
     "slogan": SITE["tagline"], "description": SITE["description"],
-    "address": {"@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD"},
     "sameAs": [s["url"] for s in SITE["socials"]],
 }
 
@@ -475,8 +474,8 @@ def nav(path, active=None):
         mobile_group("Systems", systems_items + [{"label": "All systems", "href": "systems.html"}]),
         mobile_group("Packages", pkgs_items + [{"label": "Compare engagements", "href": "packages.html"}]),
         mobile_group("Proof", proof_items),
-        mobile_link("About the studio", "about.html"),
-        mobile_link("Contact — talk to the founder", "contact.html"),
+        mobile_link("About ReWoo", "about.html"),
+        mobile_link("Contact us", "contact.html"),
         mobile_group("Explore more", more_items),
     ]
 
@@ -538,8 +537,8 @@ def footer(path):
     pkg_col = col("Engagements", [(p["name"], "packages/%s.html" % p["slug"]) for p in PACKAGES]
                   + [("Compare all", "packages.html")])
     company_col = col("Company", [
-        ("About the studio", "about.html"),
-        ("The founder", "about.html#founder"),
+        ("About ReWoo", "about.html"),
+        ("What we build", "about.html#what-we-build"),
         ("Proof — demos & benchmark", "proof.html"),
         ("AI Scope Generator", "scope-generator.html"),
         ("Security & data handling", "security.html"),
@@ -566,7 +565,7 @@ def footer(path):
         <img src="{logo}" alt="ReWoo" class="footer__logo-img" width="22" height="22">
         <span class="footer__wordmark">ReWoo</span>
       </a>
-      <p class="footer__tagline">AI systems, scoped and shipped. An independent studio in Dhaka, building for teams anywhere.</p>
+      <p class="footer__tagline">AI systems, scoped and shipped. An AI technology company building intelligent systems for teams worldwide.</p>
       <a href="mailto:{email}" class="footer__email">{email}</a>
       <a href="https://calendly.com/foradilswork/30min" target="_blank" rel="noopener noreferrer" class="footer__book">Book a 30-minute call →</a>
       <img src="{mascot}" alt="" class="footer__mascot" width="236" height="228" loading="lazy" decoding="async">
@@ -578,7 +577,7 @@ def footer(path):
     {pkg_col}
     {company_col}
   </div>
-  <div class="footer__bottom">© {year} ReWoo · Dhaka, Bangladesh · Systems designed and built to order — this site is the studio's own work.</div>
+  <div class="footer__bottom">© {year} ReWoo · Building intelligent systems for a better future — this site is the company's own work.</div>
 </footer>
 <script src="{sitejs}" defer></script>
 </body>
@@ -1221,9 +1220,9 @@ def main():
     SITEMAP_PAGES.append(("index.html", "1.0", "weekly"))
     written.append(render_template(
         "about.html", "about.html",
-        "About — An AI Systems Studio from Dhaka | ReWoo",
-        "ReWoo is an independent AI systems studio in Dhaka, Bangladesh: written plans, complete handover, "
-        "and honest feasibility — founded by Adil, an engineer with a research publication and a Kaggle Master rank.",
+        "About — Building Intelligent Systems for a Better Future | ReWoo",
+        "ReWoo is an AI technology company designing and developing intelligent systems that help businesses "
+        "automate complex workflows, improve decision-making, and unlock new opportunities.",
         "about"))
     SITEMAP_PAGES.append(("about.html", "0.8", "monthly"))
     written.append(render_template(
