@@ -1130,11 +1130,11 @@ def departments_page():
 
 # ------------------------------------------------------------- handpages ----
 
-def render_template(tpl_path, out_path, title, desc, active, jsonld=None, extra_meta=""):
+def render_template(tpl_path, out_path, title, desc, active, jsonld=None):
     with open(os.path.join(HERE, "templates", tpl_path), encoding="utf-8") as fh:
         body = fh.read()
     body = body.replace("<!--@NAV-->", nav(out_path, active)).replace("<!--@FOOTER-->", footer(out_path))
-    doc = head(title, desc, out_path, jsonld, extra_meta=extra_meta) + body
+    doc = head(title, desc, out_path, jsonld) + body
     full = os.path.join(OUT, out_path)
     with open(full, "w", encoding="utf-8") as fh:
         fh.write(doc)
@@ -1216,8 +1216,7 @@ def main():
         "ReWoo — The AI Studio You Can Audit | Agents, Pipelines, Retrieval",
         SITE["description"], None,
         [ORG_JSONLD, {"@context": "https://schema.org", "@type": "WebSite",
-                      "name": "ReWoo", "url": SITE["url"]}, faq_jsonld(HOME["faq"]["items"])],
-        extra_meta='<meta name="business-profile-verification" content="4KVeqvmh98FPgDCzwsO6klqP9-ZHpAhJQffkMDwAD1Y">'))
+                      "name": "ReWoo", "url": SITE["url"]}, faq_jsonld(HOME["faq"]["items"])]))
     SITEMAP_PAGES.append(("index.html", "1.0", "weekly"))
     written.append(render_template(
         "about.html", "about.html",
